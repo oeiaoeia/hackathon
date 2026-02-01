@@ -1,0 +1,8 @@
+{
+  "name": "CarePulse Health Dashboard",
+  "description": "A comprehensive healthcare management platform for tracking medications, vitals, routines, and care team communication.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
